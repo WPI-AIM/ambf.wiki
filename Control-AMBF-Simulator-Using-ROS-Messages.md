@@ -31,11 +31,11 @@ Similarly, the table below outlines the afObject Command Payload.
 | **joint_cmds** | An array of joint commands for children joints |
 | **position_controller_mask** | A mask to inform if the joint command is a Position Control Target or Effort Command |
 
-## Controlling Dynamic bodies as Opposed to Kinematic Bodies
+## Controlling dynamic bodies as opposed to kinematic bodies
 Both kinds of bodies (kinematic and dynamic) are controlled using the same afCommand message type. If an object is kinematic (which could be a camera or a light or a plain kinematic body), the boolean flag **enable_position_controller** has to be set to **1** in the afObjectCmd message type. This is necessary as by default the **enable_position_controller** is set to **0** and the AMBF simulator takes the wrench command. For kinematic bodies, wrench commands are meaningless.
 
-## Parenting of Bodies and Joints
-It is important to point out the way parenting works in the AMBF Simulator. This table sheds some light on this. The nodes can be considered as bodies and the arrows as joints. The resulting parenting the follows is shown in the same table.
+## Parenting of bodies and joints
+It is important to point out the way parenting works in the AMBF Simulator. This table sheds some light on this where the nodes (circles) can be considered as bodies and the arrows as joints. The resulting parenting is shown in the same table.
 
 
 
