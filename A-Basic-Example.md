@@ -52,8 +52,15 @@ torus_obj.set_force(5, -5, 10) # Set the force in the parent frame
 torus_obj.set_torque(0, 0, 0.8) # Set the torque in the parent frame
 time.sleep(5) # Sleep for a while to see the effect of the command before moving on
 
-# Similar to the pose_command, one can assign the force in a single method call
-# torus_obj.wrench_command(fx, fy, fz, nx, ny, nz) in the parent frame
+# Similarly you can directly control the wrench acting on the obj by
+# The key difference is that it's the user's job to update the forces
+# and torques in a loop otherwise the wrench in cleared after an internal
+# watchdog timer expires if a new command is not set. This is for safety
+# reasons where a user shouldn't set a wrench and then forget about it.
+for i in range(0, 5000):
+    torus_obj.set_force(5, -5, 10) # Set the force in the parent frame
+    torus_obj.set_torque(0, 0, 0.8) # Set the torque in the parent frame
+    time.sleep(0.001) # Sleep for a while to see the effect of the command before moving on
 
 # We can get the number of children and joints connected to this body as
 num_joints = torsus_obj.get_num_joints() # Get the number of joints of this object
