@@ -8,5 +8,5 @@
   * [Controlling dVRK Manipulators]
   * [Controlling a Toy Car]
 * **Concepts**
-  * [Understanding ROS Message Payloads](https://github.com/WPI-AIM/ambf/wiki/Control-AMBF-Simulator-Using-ROS-Messages)
+  * [Understanding ROS Message Payloads](https://github.com/WPI-AIM/ambf/wiki/Understanding-ROS-Message-Payloads)
   * [The AMBF Format](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
