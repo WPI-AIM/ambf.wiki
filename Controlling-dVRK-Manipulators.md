@@ -3,14 +3,16 @@
 This is an example of how to begin using the AMBF Simulator. Let's start by going to the launch file in your local cloned repository. This launch file is located in [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml). Let's open up this file in your favorite editors and uncomment the **dVRK Manipulators** while commenting out the other Robots. Your launch file should look like this.
 
 <p align="center">
-<img src="https://github.com/WPI-AIM/ambf/wiki/Images/AMBF Densely Connected Bodies2.png" width="480">
+<img src="https://github.com/WPI-AIM/ambf/wiki/Images/AMBF Launch Config File.png" width="480">
 </p>
 
 Again, be careful to not remove any whitespace, just the **#** comment symbols.
 
-Now let's launch the simulator as described in [Launching the Simulator](https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator)
+Now let's launch the simulator as described in [Launching the Simulator](https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator). Do you see the dVRK ECM, PSM, and MTM as shown below? If yes, great, otherwise close the simulator and double check to see if you have any unintended whitespaces or extra tab spaces in the [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml) file above. Correct these and relaunch the simulator
 
-Do you see the dVRK ECM, PSM and MTM? If yes, great, otherwise close the simulator and double check to see if you have any unintended whitespaces or extra tab spaces in the [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml) file above. Correct these and relaunch the simulator
+<p align="center">
+<img src="https://github.com/WPI-AIM/ambf/wiki/Images/dVRK Arms AMBF Simulator.png" width="480">
+</p>
 
 ### Controlling using RQT GUI
 As a demo, some premade RQT files have been placed in [`ambf/ambf_utilities/rqt_perspectives`](https://github.com/WPI-AIM/ambf/tree/master/ambf_utilities/rqt_perspectives) to get you up and running. 
