@@ -1,4 +1,4 @@
-## East to Use Python Client
+## Easy to Use Python Client
 For full feature set of the AMBF Simulator, it is advised that you install it on Linux (Ubuntu) 16,17 or 18. Other variants might be supported but have not yet been tested.
 
 ## The AMBF Python Client
@@ -63,8 +63,8 @@ for i in range(0, 5000):
     time.sleep(0.001) # Sleep for a while to see the effect of the command before moving on
 
 # We can get the number of children and joints connected to this body as
-num_joints = torsus_obj.get_num_joints() # Get the number of joints of this object
-children_names = tosrus_obj.get_chilren_names # Get a list of children names belonging to this obj
+num_joints = torus_obj.get_num_joints() # Get the number of joints of this object
+children_names = torus_obj.get_children_names() # Get a list of children names belonging to this obj
 
 print(num_joints)
 print(children_names)
