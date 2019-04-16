@@ -139,7 +139,7 @@ Be mindful of the white spaces as YAML is similar to Python in picking whitespac
 Now let's launch the simulator as described in [Launching the Simulator](https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator). Do you see a toy car as shown below? If yes, great, otherwise close the simulator and double check to see if you have any unintended whitespaces or extra tab spaces in the [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml) file above. Correct these and relaunch the simulator
 
 <p align="center">
-<img src="https://github.com/WPI-AIM/ambf/wiki/Images/dVRK Arms AMBF Simulator.png" width="480">
+<img src="https://github.com/WPI-AIM/ambf/wiki/Images/Toy Car.png" width="480">
 </p>
 
 
