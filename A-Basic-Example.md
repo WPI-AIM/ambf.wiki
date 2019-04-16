@@ -11,7 +11,7 @@ In your python application
 
 ```python
 # Import the Client from ambf_comm package
-from ambf_comm import Client
+from ambf_client import Client
 import time
 
 # Create a instance of the client
