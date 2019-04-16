@@ -3,7 +3,7 @@
 This is an example of how to begin using the AMBF Simulator. Let's start by going to the launch file in your local cloned repository. This launch file is located in [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml). Let's open up this file in your favorite editors and uncomment the **dVRK Manipulators** while commenting out the other Robots. Your launch file should look like this.
 
 <p align="center">
-<img src="https://github.com/WPI-AIM/ambf/wiki/Images/AMBF Launch Config File.png" width="480">
+<img src="https://github.com/WPI-AIM/ambf/wiki/Images/AMBF Launch Config File2.png" width="480">
 </p>
 
 Again, be careful to not remove any whitespace, just the **#** comment symbols.
