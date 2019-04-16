@@ -3,7 +3,7 @@
   * [Installing AMBF]
   * [Launching the Simulator]
   * [Selecting Robot(s) to Launch]
-  * [The Python Client](https://github.com/WPI-AIM/ambf/wiki/A-Basic-Example)
+  * [The Python Client](https://github.com/WPI-AIM/ambf/wiki/The-Python-Client)
 * **Examples**
   * [Controlling dVRK Manipulators]
   * [Controlling a Toy Car]
