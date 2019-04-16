@@ -2,9 +2,40 @@
 
 This is an example of how to begin using the AMBF Simulator. Let's start by going to the launch file in your local cloned repository. This launch file is located in [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml). Let's open up this file in your favorite editors and uncomment the **dVRK Manipulators** while commenting out the other Robots. Your launch file should look like this.
 
-<p align="center">
-<img src="https://github.com/WPI-AIM/ambf/wiki/Images/AMBF Launch Config File2.png" width="480">
-</p>
+```yaml
+# This is the base file for Coordination Application
+world config: ./world/world.yaml
+color config: ./color/colors.yaml
+multibody configs:
+  # - "./multi-bodies/robots/blender-toy-car.yaml"
+  # - "./multi-bodies/robots/blender-toy-car2.yaml"
+  # - "./multi-bodies/robots/blender-neuro-robot.yaml"
+  # - "./multi-bodies/robots/blender-raven2.yaml"
+  - "./multi-bodies/robots/blender-mtm.yaml"
+  - "./multi-bodies/robots/blender-psm.yaml"
+  - "./multi-bodies/robots/blender-ecm.yaml"
+  # - "./multi-bodies/robots/blender-suj.yaml"
+  # - "./multi-bodies/robots/blender-kuka.yaml"
+  # - "./multi-bodies/robots/blender-pr2.yaml"
+  # - "./multi-bodies/puzzles/parallel_structure.yaml"
+  # - "./multi-bodies/puzzles/puzzle1.yaml"
+  # - "./multi-bodies/puzzles/puzzle2.yaml"
+gripper configs:
+  - Default
+  - MTMR
+  - MTML
+  - Falcon
+  - Geomagic Touch
+  - PHANTOM Omni
+  - Razer Hydra
+Default: "./multi-bodies/grippers/single joint1.yaml"
+MTMR: "./multi-bodies/grippers/multi joint2.yaml"
+MTML: "./multi-bodies/grippers/multi joint2.yaml"
+Falcon: "./multi-bodies/grippers/single joint2.yaml"
+Geomagic Touch: "./multi-bodies/grippers/single joint1.yaml"
+PHANTOM Omni: "./multi-bodies/grippers/pr2 gripper.yaml"
+Razer Hydra: "./multi-bodies/grippers/pr2 gripper.yaml"
+```
 
 Again, be careful to not remove any whitespace, just the **#** comment symbols.
 
