@@ -19,4 +19,4 @@ In general, the current version 0.1 of the AMBF Format can specify the following
 * **Lights**
 * **Sensors**
   * Types of Sensors
-    * Proximity Sensors (using Ray Tracking)
+    * Proximity Sensors (using Ray Tracing)
