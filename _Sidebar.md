@@ -15,12 +15,12 @@
 * [The AMBF Format](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
 
   **MultiBody Data-Blocks**
-  * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-  * [Body Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-  * [Joint Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-  * [Sensor Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+  * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/Multibody-Header-Data-Block)
+  * [Body Data-Block](https://github.com/WPI-AIM/ambf/wiki/Multibody-Body-Data-Block)
+  * [Joint Data-Block](https://github.com/WPI-AIM/ambf/wiki/Multibody-Joint-Data-Block)
+  * [Sensor Data-Block](https://github.com/WPI-AIM/ambf/wiki/Multibody-Sensor-Data-Block)
 
   **World Data-Blocks**
-  * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-  * [Light Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-  * [Camera Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+  * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/World-Header-Data-Block)
+  * [Light Data-Block](https://github.com/WPI-AIM/ambf/wiki/World-Light-Data-Block)
+  * [Camera Data-Block](https://github.com/WPI-AIM/ambf/wiki/World-Camera-Data-Block)
