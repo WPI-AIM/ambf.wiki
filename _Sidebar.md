@@ -14,13 +14,13 @@
 * [Understanding ROS Message Payloads](https://github.com/WPI-AIM/ambf/wiki/Understanding-ROS-Message-Payloads)
 * [The AMBF Format](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
 
-  * **MultiBody Data-Blocks**
-    * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-    * [Body Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-    * [Joint Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-    * [Sensor Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+  **MultiBody Data-Blocks**
+  * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+  * [Body Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+  * [Joint Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+  * [Sensor Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
 
-  * **World Data-Blocks**
-    * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-    * [Light Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
-    * [Camera Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+  **World Data-Blocks**
+  * [Header Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+  * [Light Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
+  * [Camera Data-Block](https://github.com/WPI-AIM/ambf/wiki/The-AMBF-Description-Format)
