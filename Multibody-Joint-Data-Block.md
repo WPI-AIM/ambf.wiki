@@ -33,13 +33,28 @@ The items in the joint data block are explained below.
 
 ***
 
-* #### controller:
-
-***
-
 * #### type:
 
 ***
 
 * #### offset:
 
+***
+
+* #### joint erp:
+
+***
+
+* #### joint cfm:
+
+***
+
+* #### stiffness:
+
+***
+
+* #### damping:
+
+***
+
+* #### controller:
