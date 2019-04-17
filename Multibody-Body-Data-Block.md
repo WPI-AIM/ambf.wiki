@@ -4,29 +4,93 @@ The Body Data-Block, as the name indicates, is used to define a body. The parame
 * #### name
 This name is the set to specify the topic name for this body. This name is prepended with the namespace parameter.
 
+***
+
+* #### namespace
+
+***
+
 * #### mesh
 This specifies the mesh file for this body. If the mesh is empty, this body shall be treated without collision. The mesh name is combined with the high resolution path to get the visual mesh and with low resolution path to get the collision mesh.
+
+***
+
+* #### collision mesh
+
+***
+
+* #### shape
+
+***
+
+* #### collision shape
+
+***
 
 * #### mass: 0.3
 This is the mass of the body. If the mass is set to 0, the body is kinematic.
 
+***
+
 * #### location:
 This is the initial location of the body in the world frame. This location will of course change as the simulation goes on and the body interacts with other objects in the simulation
+
+***
 
 * #### inertia:
 This is the principal inertia of the object. If not specified. It is computed internally by utilizing the collision mesh's geometry
 
+***
+
 * #### inertial offset:
 This is the inertial offset from the mesh origin. This helps in giving the user the ability to define a mesh's origin at a convenient location without having to place it at the body's center of mass. The inertial offset can then be added. If the inertial offset if not specified, it is computed internally by the AMBF Framework based on the collision mesh's geometry.
 
+***
+
+* #### publish children names:
+
+***
+
+* #### publish joint names:
+
+***
+
+* #### publish joint positions:
+
+***
+
+* #### friction:
+
+***
+
+* #### damping:
+
+***
+
+* #### restitution:
+
+***
+
+* #### collision groups:
+
+***
+
+* #### controller:
+
+***
+
 * #### color:
 There are three different ways of specifying the color for a body. You can either use the **color** key and then specify a color from the [ambf/ambf_models/descriptions/color/colors.yaml](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/color/colors.yaml)
+
+***
 
 * #### color rgba:
 Instead of picking a color name as in the field above. You can specify the raw color value using:
 ```yaml
 color rgba: {r: 0.5, g: 0.5, b: 0.5, a: 1.0}.
 ```
+
+***
 
 * #### color components:
 For even greater control of color. You can use the color components key:
