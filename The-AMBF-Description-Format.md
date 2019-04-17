@@ -20,3 +20,48 @@ In general, the current version 0.1 of the AMBF Format can specify the following
 * **Sensors**
   * Types of Sensors
     * Proximity Sensors (using Ray Tracing)
+
+### Delving Deeper into the AMBF Format
+We can start by examining a very basic example of a multibody defined by the AMBF Format. This multibody Consists
+of two Rigid Bodies and a Joint.
+
+```yaml
+bodies: [BodyA, BodyB]
+joints: [JointA]
+high resolution path: ./high_res/
+low resolution path: ./low_res/
+namespace: /ambf/env/
+
+BodyA:
+  name: base_plate
+  mesh: base_plate.STL
+  mass: 5.0
+  location:
+    orientation: {p: -0.0, r: 0.0, y: 0.0}
+    position: {x: 1.0, y: 0.0, z: -1.0}
+  color: orange_tomato
+
+BodyB:
+  name: latch
+  mesh: latch.STL
+  mass: 0.3
+  location:
+    orientation: {p: 1.571, r: -0.0, y: 0.0}
+    position: {x: 1.0, y: -0.85, z: -1.0}
+  inertial offset:
+    orientation: {p: 0, r: 0, y: 0}
+    position: {x: 0.0, y: -0.162, z: -0.003}
+  color: red_crimson
+
+JointA:
+  name: hinge_AB
+  parent: BodyA
+  child: BodyB
+  parent axis: {x: 1.0, y: 0.0, z: 0.0}
+  parent pivot: {x: 0.0, y: -0.85, z: 0.0}
+  child axis: {x: 0.0, y: 0.0, z: 1.0}
+  child pivot: {x: 0.0, y: 0.0, z: 0.0}
+  type: revolute
+```
+
+
