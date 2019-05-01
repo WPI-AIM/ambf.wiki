@@ -9,7 +9,7 @@
 | **joint_cmds** | An array of joint commands for children joints |
 | **position_controller_mask** | A mask to inform if the joint command is a Position Control Target or Effort Command |
 
-## Control Field Elaborated:
+## Types of Controllers:
 
 The ObjectCmd has two distinct control fields. One being the afBody's Cartesian Pose Control using **pose**, **wrench** and **enable_position_control** payload fields and the other being the joint control of connected bodies using the **joint_cmds** and **position_control_mask** payload fileds.
 
