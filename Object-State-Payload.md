@@ -1,4 +1,4 @@
-## afObject Messages
+## afObject State Message
 
 The following table describes the payload of the State message for any _afObject_.
 
