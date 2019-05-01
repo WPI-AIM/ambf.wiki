@@ -1,4 +1,4 @@
-## afObject Command Messages
+## afObject Command Message
 
 |ObjectCmd Payload| Description |
 | --- | --- |
