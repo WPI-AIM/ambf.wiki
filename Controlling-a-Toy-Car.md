@@ -1,43 +1,36 @@
 ### Controlling a Toy Car with Suspension
 
-This is an example of how to begin using the AMBF Simulator. Let's start by going to the launch file in your local cloned repository. This launch file is located in [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml). Let's open up this file in your favorite editors and uncomment the **Toy Car 2** while commenting out the other Robots. Your launch file should look like this.
+This is an example of how to begin using the AMBF Simulator. Let's start by going to the launch file in your local cloned repository. This launch file is located in [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml).
 
 ```yaml
 # This is the base file for Coordination Application
 world config: ./world/world.yaml
 color config: ./color/colors.yaml
+input devices config: ./input_devices/input_devices.yaml
 multibody configs:
-  # - "./multi-bodies/robots/blender-toy-car.yaml"
-  - "./multi-bodies/robots/blender-toy-car2.yaml"
-  # - "./multi-bodies/robots/blender-neuro-robot.yaml"
-  # - "./multi-bodies/robots/blender-raven2.yaml"
-  # - "./multi-bodies/robots/blender-mtm.yaml"
-  # - "./multi-bodies/robots/blender-psm.yaml"
-  # - "./multi-bodies/robots/blender-ecm.yaml"
-  # - "./multi-bodies/robots/blender-suj.yaml"
-  # - "./multi-bodies/robots/blender-kuka.yaml"
-  # - "./multi-bodies/robots/blender-pr2.yaml"
-  # - "./multi-bodies/puzzles/parallel_structure.yaml"
-  # - "./multi-bodies/puzzles/puzzle1.yaml"
-  # - "./multi-bodies/puzzles/puzzle2.yaml"
-gripper configs:
-  - Default
-  - MTMR
-  - MTML
-  - Falcon
-  - Geomagic Touch
-  - PHANTOM Omni
-  - Razer Hydra
-Default: "./multi-bodies/grippers/single joint1.yaml"
-MTMR: "./multi-bodies/grippers/multi joint2.yaml"
-MTML: "./multi-bodies/grippers/multi joint2.yaml"
-Falcon: "./multi-bodies/grippers/single joint2.yaml"
-Geomagic Touch: "./multi-bodies/grippers/single joint1.yaml"
-PHANTOM Omni: "./multi-bodies/grippers/pr2 gripper.yaml"
-Razer Hydra: "./multi-bodies/grippers/pr2 gripper.yaml"
+  - "./multi-bodies/robots/blender-toy-car.yaml" #0
+  - "./multi-bodies/robots/blender-toy-car2.yaml" #1
+  - "./multi-bodies/robots/blender-neuro-robot.yaml" #2
+  - "./multi-bodies/robots/blender-raven2.yaml" #3
+  - "./multi-bodies/robots/blender-mtm.yaml" #4
+  - "./multi-bodies/robots/blender-psm.yaml" #5
+  - "./multi-bodies/robots/blender-ecm.yaml" #6
+  - "./multi-bodies/robots/blender-suj.yaml" #7
+  - "./multi-bodies/robots/blender-kuka.yaml" #8
+  - "./multi-bodies/robots/blender-pr2.yaml" #9
+  - "./multi-bodies/puzzles/parallel_structure.yaml" #10
+  - "./multi-bodies/puzzles/puzzle1.yaml" #11
+  - "./multi-bodies/puzzles/puzzle2.yaml" #12
 ```
 
-Again, be careful to not remove any whitespace, just the **#** comment symbols.
+We can see that the **Toy Car(s)** are defined at Index 0 (Simple) and 1 (With Suspension).
+
+Now let's launch the simulator as follows:
+```
+cd ~/ambf/bin/<os>
+./ambf_simulator -l 1
+```
+Do you see the toy-car as shown below? If yes, great, otherwise close the simulator and double check to see that the indexes match the toy-car in your [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml) file.
 
 Now we need one more modification. Open the [`ambf/ambf_models/descriptions/multi-bodies/robots/blender-toy-car2.yaml`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/multi-bodies/robots/blender-toy-car2.yaml) in your favorite text editor. We need to add some additional launch variables which would tell the simulator to **publish children** and **joint names** of **non-root** bodies. By default, the Simulator publishes the joint names and joint positions of root links and not the links that occur down the hierarchy. This can be easily changed in the AMBF description file of a Robot/Multibody.
 
