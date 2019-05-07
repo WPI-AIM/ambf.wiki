@@ -28,7 +28,7 @@ We can see that the dVRK Manipulators are defined at Index 4 (MTM), 5 (PSM) and 
 Now let's launch the simulator as follows:
 ```
 cd ~/ambf/bin/<os>
-./ambf_simulator -l 4, 5, 6
+./ambf_simulator -l 4,5,6
 ```
 Do you see the dVRK ECM, PSM, and MTM as shown below? If yes, great, otherwise close the simulator and double check to see that the indexes match the dVRK manipulators in your [`ambf/ambf_models/descriptions/launch`](https://github.com/WPI-AIM/ambf/blob/master/ambf_models/descriptions/launch.yaml) file.
 
