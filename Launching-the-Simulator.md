@@ -22,6 +22,6 @@ If we want to run multiple robots, we can simply use a comma-separated list as f
 
 ```
 cd ~/ambf/bin/<os>
-./ambf_simulator -l 1, 6, 10
+./ambf_simulator -l 1,6,10
 ```
 If we don't specify the `-l` flag, the first multi-body defined in the `multibody configs` data block is launched
