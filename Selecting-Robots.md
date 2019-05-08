@@ -23,4 +23,4 @@ multibody configs:
   - "./multi-bodies/puzzles/puzzle2.yaml" #12
 ```
 
-After this. Let's run the simulator as described in [**Launching the Simulator**](https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator)
+Now let's run the simulator as described in [**Launching the Simulator**](https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator)
