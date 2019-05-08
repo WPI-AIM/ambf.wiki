@@ -36,7 +36,7 @@ Do you see the dVRK ECM, PSM, and MTM as shown below? If yes, great, otherwise c
 <img src="https://github.com/WPI-AIM/ambf/wiki/Images/dVRK Arms AMBF Simulator.png" width="480">
 </p>
 
-### Controlling using RQT GUI
+### Controlling via RQT GUI
 As a demo, some premade RQT files have been placed in [`ambf/ambf_utilities/rqt_perspectives`](https://github.com/WPI-AIM/ambf/tree/master/ambf_utilities/rqt_perspectives) to get you up and running. 
 
 In a terminal, launch rqt_gui using:
@@ -52,7 +52,7 @@ Note that AMBF could be installed in a non-default path in your system, so make 
 Great. You should see some topics already visible for selection in the rqt_gui. Select the checkbox for any topics to see the effect on the corresponding dVRK manipulator. Uncheck the checkbox to reset the commands. You 
 can expand the topics in the RQT Gui to see what kind of command are we issuing to the manipulators.
 
-### Controlling using the Python Client
+### Controlling via AMBF Python Client
 Now let's use the provided python client for finer control of the manipulators. you can use the following python code snippet:
 
 ```python
