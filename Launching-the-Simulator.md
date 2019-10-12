@@ -25,3 +25,19 @@ cd ~/ambf/bin/<os>
 ./ambf_simulator -l 1,6,10
 ```
 If we don't specify the `-l` flag, the first multi-body defined in the `multibody configs` data block is launched
+
+There is a second option to the launch desired multi-bodies, if one has an AMBF description file in the home directory `/users/potato/tests/robot.yaml`, this file can be launched directly as follows
+
+```
+cd ~/ambf/bin/<os>
+./ambf_simulator -a /users/potato/tests/robot.yaml
+```
+
+Similarly, as it the case with the `-l` flag, multiple filenames can be launch by comma separated values. E.g.
+
+```
+cd ~/ambf/bin/<os>
+./ambf_simulator -a /users/potato/tests/robot.yaml,/users/potato/tests/car.yaml
+```
+
+Lastly, the `-l` and `-a` flags can be used together to launch some files based on the index and some based on the filenames.
