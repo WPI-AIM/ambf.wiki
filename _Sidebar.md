@@ -5,6 +5,7 @@
 * [Launching the Simulator](https://github.com/WPI-AIM/ambf/wiki/Launching-the-Simulator)
 * [Selecting Robot(s) to Launch](https://github.com/WPI-AIM/ambf/wiki/Selecting-Robots)
 * [The Python Client](https://github.com/WPI-AIM/ambf/wiki/The-Python-Client)
+* [Introduction to Input Devices](https://github.com/WPI-AIM/ambf/wiki/Input-Devices)
 
 **Examples**
 * [Controlling dVRK Manipulators](https://github.com/WPI-AIM/ambf/wiki/Controlling-dVRK-Manipulators)
