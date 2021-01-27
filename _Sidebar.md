@@ -7,7 +7,7 @@
 * [The Python Client](https://github.com/WPI-AIM/ambf/wiki/The-Python-Client)
 * [Understanding the Specification on Input Devices](https://github.com/WPI-AIM/ambf/wiki/Input-Devices)
 * [Understanding Command Line Arguments](https://github.com/WPI-AIM/ambf/wiki/Command-Line-Arguments)
-* [Keyboard and Mouse Shortcuts](https://github.com/WPI-AIM/ambf/wiki/Keyboard-Shortcuts)
+* [Keyboard and Mouse Shortcuts](https://github.com/WPI-AIM/ambf/wiki/Keyboard-and-Mouse-Shortcuts)
 * [Publishing Camera Feed and Depth Point Cloud](https://github.com/WPI-AIM/ambf/wiki/Camera-feed-and-depth-camera)
 
 **Examples**
