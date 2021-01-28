@@ -64,4 +64,4 @@ You can also view either topic in `RViz`.
 
 Here is an example image:
 
-
+<a href="https://drive.google.com/uc?export=view&id=<FILEID>"><img src="https://drive.google.com/uc?export=view&id=1Lo5zwr7MrdbTpCumH9z6ll1pgJJUjLhH" style="width: 350px; max-width: 100%; height: auto" title="Click to enlarge picture" />
