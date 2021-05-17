@@ -4,7 +4,7 @@ For a specific ADF file, `A.yaml`, there is a global boolean flag called `ignore
 
 For finer collision filtering, each object (rigid body, soft body etc) has an optional array field called `collision groups`. This array can be allocated with positive integer indices. All the objects in the scene (defined using a single or multiple ADF files) that have a common collision group index will collide, and the ones that do not have a common collision group index will not collide with each other. If the `collision groups` array for an object is empty, it means it has no collision filtering is defined and will collide with all the objects in the scene (and with objects in the scene defined via the same ADF file if `ignore inter-collision: False`).
 
-Of course, the collision groups can be set to achieve more advanced collision filtering, here is an example.
+Of course, the collision groups can be set to achieve more advanced collision filtering, here is an example. (NOTE: all the rest of body attributes have been omitted for clarity.)
 ``` yaml
 body1:
 collision groups: [0]
