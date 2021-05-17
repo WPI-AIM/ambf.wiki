@@ -10,6 +10,9 @@
 * [Keyboard and Mouse Shortcuts](https://github.com/WPI-AIM/ambf/wiki/Keyboard-and-Mouse-Shortcuts)
 * [Publishing Camera Feed and Depth Point Cloud](https://github.com/WPI-AIM/ambf/wiki/Camera-feed-and-depth-camera)
 
+**Conecpt**
+* [Collision Filtering](https://github.com/WPI-AIM/ambf/wiki/Collision-Filtering)
+
 **Examples**
 * [Object Control Via GUI](https://github.com/WPI-AIM/ambf/tree/ambf-1.0/ambf_ros_modules/examples/object_control_example)
 * [Gripper Control Via Input Device](https://github.com/WPI-AIM/ambf/tree/ambf-1.0/ambf_ros_modules/examples/gripper_control_examples)
