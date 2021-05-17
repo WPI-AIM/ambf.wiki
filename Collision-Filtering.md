@@ -7,16 +7,16 @@ For finer collision filtering, each object (rigid body, soft body etc) has an op
 Of course, the collision groups can be set to achieve more advanced collision filtering, here is an example. (NOTE: all the rest of object attributes have been omitted for clarity.)
 ``` yaml
 body1:
-collision groups: [0]
+  collision groups: [0]
 
 body2:
-collision groups: [0, 1]
+  collision groups: [0, 1]
 
 body3:
-collision groups: [1, 2]
+  collision groups: [1, 2]
 
 body4:
-collision groups: [2]
+  collision groups: [2]
 ```
 
 In the minimal example above, the following collision filtering ensues:
