@@ -58,7 +58,7 @@ The camera feed is published to the following topic:
 
 and the depth pointcloud is published to the following topics:
 
- `/<namespace>/<camera_name>/DephtData/`
+ `/<namespace>/<camera_name>/DepthData/`
 
 You can also view either topic in `RViz`.
 
