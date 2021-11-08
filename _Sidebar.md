@@ -9,6 +9,7 @@
 * [Understanding Command Line Arguments](https://github.com/WPI-AIM/ambf/wiki/Command-Line-Arguments)
 * [Keyboard and Mouse Shortcuts](https://github.com/WPI-AIM/ambf/wiki/Keyboard-and-Mouse-Shortcuts)
 * [Publishing Camera Feed and Depth Point Cloud](https://github.com/WPI-AIM/ambf/wiki/Camera-feed-and-depth-camera)
+* [Preprocessing Shaders](https://github.com/WPI-AIM/ambf/wiki/preprocessing-shaders)
 
 **Conecpt**
 * [Collision Filtering](https://github.com/WPI-AIM/ambf/wiki/Collision-Filtering)
