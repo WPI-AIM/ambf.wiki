@@ -59,6 +59,9 @@ Now let's use the provided python client for finer control of the manipulators. 
 # Import the Client from ambf_client package
 from ambf_client import Client
 import time
+import sys
+if sys.version_info[0] < 3:
+    input = raw_input
 
 # Create a instance of the client
 _client = Client()
@@ -68,7 +71,7 @@ _client = Client()
 _client.connect()
 
 print('\n\n----')
-raw_input("We can see what objects the client has found. Press Enter to continue...")
+input("We can see what objects the client has found. Press Enter to continue...")
 # You can print the names of objects found. We should see all the links found
 print(_client.get_obj_names())
 
@@ -79,14 +82,14 @@ psm_handle = _client.get_obj_handle('psm/baselink')
 
 # Similarly we can get a handle to any link lower in the hierarchy rather
 # than the root link. Let's get a handle to MTMs wrist platform link
-mtm_wrist_handle = _client.get_obj_handle('mtm/WristYaw')
+mtm_wrist_roll_handle = _client.get_obj_handle('mtm/WristRoll')
 
 # Let's sleep for a very brief moment to give the internal callbacks
 # to sync up new data from the running simulator
 time.sleep(0.2)
 
 print('\n\n----')
-raw_input("Let's Get Some Pose Info. Press Enter to continue...")
+input("Let's Get Some Pose Info. Press Enter to continue...")
 # Not we can print the pos and rotation of object in the World Frame
 print('ECM Base Pos:')
 print(ecm_handle.get_pos())
@@ -97,10 +100,10 @@ print(psm_handle.get_rot())
 
 print(' ')
 print('MTM Wrist Fixed Rotation:')
-print(mtm_wrist_handle.get_rpy())
+print(mtm_wrist_roll_handle.get_rpy())
 
 print('\n\n----')
-raw_input("Let's get Joints and Children Info. Press Enter to continue...")
+input("Let's get Joints and Children Info. Press Enter to continue...")
 # We can get the number of children and joints connected to each object as
 ecm_num_joints = ecm_handle.get_num_joints() # Get the number of joints of this object
 psm_children_names = psm_handle.get_children_names() # Get a list of children names belonging to this obj
@@ -112,25 +115,25 @@ print('Name of PSM\'s children:')
 print(psm_children_names)
 
 print('\n\n----')
-raw_input("Control ECMs joint positions. Press Enter to continue...")
+input("Control ECMs joint positions. Press Enter to continue...")
 # Now let's control some joints
 # The 1st joint, which the ECM Yaw
 ecm_handle.set_joint_pos(0, 0)
 # The 2nd joint, which is the ECM Pitch
 ecm_handle.set_joint_pos(1, -0.2)
 # The 3rd Kinematic or 7th Actual Joint, which is the Prismatic Insertion Joint
-ecm_handle.set_joint_pos(6, 0.1)
+ecm_handle.set_joint_pos(2, 0.1)
 
 print('\n\n----')
-raw_input("Mixed Pos and Effort control of PSM\'s joints. Press Enter to continue...")
+input("Mixed Pos and Effort control of PSM\'s joints. Press Enter to continue...")
 # For the PSM let's control some in position and some in effort mode
 # The 1st joint, which the PSM Yaw
-psm_handle.set_joint_effort(0, 0.5)
+psm_handle.set_joint_pos(0, 0.5)
 # The 3rd Kinematic joint, which is the PSM Insertion Joint
-psm_handle.set_joint_pos(3, -0.2)
+psm_handle.set_joint_effort(2, -0.5)
 
 print('\n\n----')
-raw_input("Set force on MTM's Wrist Yaw link for 5 secs. Press Enter to continue...")
+input("Set force on MTM's Wrist Roll link for 5 secs. Press Enter to continue...")
 # Let's directly control the forces and torques on the mtmWristYaw Link
 # Notice that these are in the world frame. Another important thing to notice
 # is that unlike position control, forces control requires a continuous update
@@ -138,18 +141,18 @@ raw_input("Set force on MTM's Wrist Yaw link for 5 secs. Press Enter to continue
 # is purely for safety reasons to prevent unchecked forces in case of malfunctioning
 # python client code
 for i in range(0, 500):
-    mtm_wrist_handle.set_force(0, 0, 10) # Set 10 N in the World Z axis
+    mtm_wrist_roll_handle.set_force(0, 0, 10) # Set 10 N in the World Z axis
     time.sleep(0.01) # Run the loop for 10 seconds
 
 print('\n\n----')
-raw_input("Set wrench on MTM's Wrist Yaw link for 5 secs. Press Enter to continue...")
+input("Set wrench on MTM's Wrist Roll link for 5 secs. Press Enter to continue...")
 # Similarly we can individually apply the torque
 for i in range(0, 500):
-    mtm_wrist_handle.set_torque(0, 3, 0) # Set 10 Nm in the World Y axis
+    mtm_wrist_roll_handle.set_torque(0, 3, 0) # Set 10 Nm in the World Y axis
     time.sleep(0.01) # Run the loop for 10 seconds
 
 print('\n\n----')
-raw_input("Let's clean up. Press Enter to continue...")
+input("Let's clean up. Press Enter to continue...")
 # Lastly to cleanup
 _client.clean_up()
 
