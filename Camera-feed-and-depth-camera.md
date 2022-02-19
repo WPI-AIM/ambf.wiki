@@ -7,6 +7,8 @@ Once these packages are installed, you can rebuild ambf to automatically enable 
 
 Now you can edit your `world.yaml` file that contains the cameras for which you want to enable camera feed and/or depth pointcloud publishing.
 
+**NOTE: Cameras can be defined either in a `world` file or regular ADF files (as shown here [world_stereo.yaml](https://github.com/collaborative-robotics/surgical_robotics_challenge/blob/master/ADF/world/world_stereo.yaml) and here [stereo_cameras.yaml](https://github.com/LCSR-SICKKIDS/volumetric_drilling/blob/master/ADF/stereo_cameras.yaml)). The `world` filepath is defined in the `launch` file (as shown here [world filepath in launch file](https://github.com/WPI-AIM/ambf/blob/ambf-2.0/ambf_models/descriptions/launch.yaml#L2)). If you are using a different launch file by providing the `--launch_file` argument, then most probably you are also using a different world file as defined in that launch file, so always make sure that you are setting the flags below for the correct camera for it to publish its video and/or depth.**
+
 The default world file is located here:
 https://github.com/WPI-AIM/ambf/blob/ambf-1.0/ambf_models/descriptions/world/world.yaml
 
