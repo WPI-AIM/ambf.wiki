@@ -38,6 +38,7 @@ camera1:
   # publish image interval: 1 # Publish every nth scene update
   # publish depth: True
   # publish depth interval: 10 # Publish every nth scene update
+  # publish image resolution: {width: 1920, height: 1080}
 ```
 
 By uncommenting/adding the following line, we can enable camera feed publishing
@@ -63,6 +64,18 @@ and the depth pointcloud is published to the following topics:
  `/<namespace>/<camera_name>/DepthData/`
 
 You can also view either topic in `RViz`.
+
+## Setting the image resolution:
+
+The default resolution of published images and depth point cloud is `640x480` pixels. To change it, the following field can be set by un-comment/adding it to the camera description. :
+
+```yaml
+publish image resolution: {width: 1920, height: 1080} #In pixels
+```
+
+In this case, the published image from the specific camera will be `1920x1080` pixels.
+
+## Example:
 
 Here is an example image:
 
