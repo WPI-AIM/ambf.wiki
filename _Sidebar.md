@@ -8,11 +8,12 @@
 * [Understanding the Input Device Specification](https://github.com/WPI-AIM/ambf/wiki/Input-Devices)
 * [Understanding Command Line Arguments](https://github.com/WPI-AIM/ambf/wiki/Command-Line-Arguments)
 * [Keyboard and Mouse Shortcuts](https://github.com/WPI-AIM/ambf/wiki/Keyboard-and-Mouse-Shortcuts)
-* [Publishing Camera Feed and Depth Point Cloud](https://github.com/WPI-AIM/ambf/wiki/Camera-feed-and-depth-camera)
-* [Preprocessing Shaders](https://github.com/WPI-AIM/ambf/wiki/preprocessing-shaders)
 
-**Conecpt**
+**Concepts:**
 * [Collision Filtering](https://github.com/WPI-AIM/ambf/wiki/Collision-Filtering)
+* [Preprocessing Shaders](https://github.com/WPI-AIM/ambf/wiki/preprocessing-shaders)
+* [Publishing Camera Feed and Depth Point Cloud](https://github.com/WPI-AIM/ambf/wiki/Camera-feed-and-depth-camera)
+* [Setting Per Object or Per Model Level Gravity:](https://github.com/WPI-AIM/ambf/discussions/199)
 
 **Examples**
 * [Object Control Via GUI](https://github.com/WPI-AIM/ambf/tree/ambf-1.0/ambf_ros_modules/examples/object_control_example)
