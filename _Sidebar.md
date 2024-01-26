@@ -9,6 +9,7 @@
 * [Understanding Command Line Arguments](https://github.com/WPI-AIM/ambf/wiki/Command-Line-Arguments)
 * [Keyboard and Mouse Shortcuts](https://github.com/WPI-AIM/ambf/wiki/Keyboard-and-Mouse-Shortcuts)
 * [Mouse Control Multipliers](https://github.com/WPI-AIM/ambf/wiki/Mouse-Control-Multipliers)
+* [Import volume from 3D Slicer](https://github.com/LCSR-CIIS/ambf_util_slicer_plugin)
 
 **Concepts:**
 * [Collision Filtering](https://github.com/WPI-AIM/ambf/wiki/Collision-Filtering)
