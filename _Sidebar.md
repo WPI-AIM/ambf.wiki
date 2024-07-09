@@ -29,3 +29,4 @@
 * [Sensors, Actuators, and Constraint-Based Grasping](https://github.com/WPI-AIM/ambf/tree/ambf-2.0/ambf_ros_modules/examples/sensors_actuators_example)
 * [Controlling dVRK Manipulators](https://github.com/WPI-AIM/ambf/wiki/Controlling-dVRK-Manipulators)
 * [Controlling a Toy Car](https://github.com/WPI-AIM/ambf/wiki/Controlling-a-Toy-Car)
+* [Contact Sensors]((https://github.com/WPI-AIM/ambf/wiki/examples/contact-sensors))
