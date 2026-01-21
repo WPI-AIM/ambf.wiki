@@ -24,12 +24,12 @@
 * [Camera intrinsics or projection matrix](https://github.com/WPI-AIM/ambf/wiki/set-camera-intrinsics-or-projection-matrix)
 
 **Examples**
-* [Object Control Via GUI](https://github.com/WPI-AIM/ambf/tree/ambf-2.0/ambf_ros_modules/examples/object_control_example)
-* [Gripper Control Via Input Device](https://github.com/WPI-AIM/ambf/tree/ambf-2.0/ambf_ros_modules/examples/gripper_control_examples)
-* [Robot Teleop Via Input Device](https://github.com/WPI-AIM/ambf/tree/ambf-2.0/ambf_ros_modules/examples/input_device_teleop_example)
-* [Robot Control Via Joystick/Gamepad](https://github.com/WPI-AIM/ambf/tree/ambf-2.0/ambf_ros_modules/examples/jointstick_control_example)
-* [Rendering Point Clouds](https://github.com/WPI-AIM/ambf/tree/ambf-2.0/ambf_ros_modules/examples/point_cloud_example)
-* [Sensors, Actuators, and Constraint-Based Grasping](https://github.com/WPI-AIM/ambf/tree/ambf-2.0/ambf_ros_modules/examples/sensors_actuators_example)
+* [Object Control Via GUI](https://github.com/WPI-AIM/ambf/tree/ambf-3.0/ros_modules/examples/object_control_example)
+* [Gripper Control Via Input Device](https://github.com/WPI-AIM/ambf/tree/ambf-3.0/ros_modules/examples/gripper_control_examples)
+* [Robot Teleop Via Input Device](https://github.com/WPI-AIM/ambf/tree/ambf-3.0/ros_modules/examples/input_device_teleop_example)
+* [Robot Control Via Joystick/Gamepad](https://github.com/WPI-AIM/ambf/tree/ambf-3.0/ros_modules/examples/jointstick_control_example)
+* [Rendering Point Clouds](https://github.com/WPI-AIM/ambf/tree/ambf-3.0/ros_modules/examples/point_cloud_example)
+* [Sensors, Actuators, and Constraint-Based Grasping](https://github.com/WPI-AIM/ambf/tree/ambf-3.0/ros_modules/examples/sensors_actuators_example)
 * [Controlling dVRK Manipulators](https://github.com/WPI-AIM/ambf/wiki/Controlling-dVRK-Manipulators)
 * [Controlling a Toy Car](https://github.com/WPI-AIM/ambf/wiki/Controlling-a-Toy-Car)
 * [Contact Sensors](https://github.com/WPI-AIM/ambf/wiki/Contact-Sensors)
